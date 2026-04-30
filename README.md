@@ -1,2 +1,2 @@
 # DA_ProjectChallenges
-Contains coding challenges done
+This ripository will contain coding challenges done
